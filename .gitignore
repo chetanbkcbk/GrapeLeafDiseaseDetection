@@ -1,0 +1,23 @@
+# Node.js dependencies
+node_modules/
+package-lock.json
+
+# Python virtual environment
+venv/
+
+# Windows shortcuts
+*.lnk
+
+# Machine Learning Module specific ignores
+model.h5
+model_good.h5
+AugData/
+Temp/
+Temp_check/
+test/
+ip.JPG
+
+# Frontend specific ignores (Angular)
+.angular/
+dist/
+Remedies.txt

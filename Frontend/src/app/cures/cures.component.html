@@ -1,0 +1,18 @@
+<div class="cures-wrapper">
+  <div class="cures-header">
+    {{diseaseName}}
+  </div>
+ 
+  <div class="cures-steps">
+    <div *ngFor="let step of steps; let i = index" class="step">
+      <h2 (click)="toggleStep(i)">{{step.title}}</h2>
+      <hr *ngIf="expandedStepIndex===i">
+      <div *ngIf="expandedStepIndex === i" class="step-detail">
+        <img [src]="step.image" height="100px">
+        <p>{{step.description}}</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
